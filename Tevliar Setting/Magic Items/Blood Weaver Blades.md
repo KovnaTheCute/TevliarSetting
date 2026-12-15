@@ -1,1 +1,2 @@
-Very rare 
+#MagicItem
+*Very Rare Weapon*
