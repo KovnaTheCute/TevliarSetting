@@ -10,6 +10,8 @@
 [[Scale of Storms Command]]
 [[Zephyr's Armor]]
 
+[[Blood Weaver]]
+
 # Legendary
 [[Amulet of Abyssal Lament]]
 [[Ring of Expanded Attunement]]
