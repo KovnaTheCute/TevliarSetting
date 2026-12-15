@@ -10,4 +10,4 @@ As a bonus action the wielder of the Blood Weaver Blades may use some charges fr
 - The blood stored in the dagger wraps around the user, forming a swirling vortex of blood in defense. The wielder may expend any number of the daggers charges, up to maximum of five. For each charge expended this way the wielder gains +1 AC until the start of their next turn. 
 - The blood clings to the limbs of the wielder, enhancing their physical capabilities. Until the start of the wielders next turn they are unaffected by difficult terrain, can move double their usual speed, and can jump double the usual distance. Additionally the wielder does not suffer any damage due to falling during the duration.
 
-After twelve hours without gaining a charge the daggers start to lose charges. The first time the bl
+After twelve hours without gaining a charge the dagger starts to lose charges. The first time the dagger loses charges it loses one charge. Every subsequent hour it loses an increasing number of charges, going up by one every hour (The second hour it loses two, the third hour it loses three, etc.). Once the dagger runs out of charges it st
