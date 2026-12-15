@@ -1,8 +1,8 @@
 #MagicItem
 *Very Rare Weapon*
 *10,000gp* 
-*Requires *
-Blood weaver blades consist of a pair of weapons connected by a chain. One of the weapons is always a dagger, the other is a blade of the users preference.
+*Requires Attunement*
+Blood weaver blades consist of a pair of weapons connected by a chain. One of the weapons is always a dagger, the other takes a form the attuned wielder desires at the time of attunement. In order to attune to the Blood Weaver Blades the user must use them to draw their own blood, . 
 
 Each time a creature is hit with the dagger it reaps the blood from the wound dealing 1d4 magical piercing damage and gaining one charge. Creatures that do not have blood, such as skeletons, still take the magical piercing but do not create a charge. The dagger can store a maximum of ten charges, any charges gained beyond this are lost. 
 
