@@ -1,6 +1,9 @@
 #MagicItem
 *Very Rare Weapon*
 *10,000gp*
-Blood weaver blades consist of a pair of weapons connected by a chain. One of the weapons is always a dagger, the other is up to the preference of the user.
+Blood weaver blades consist of a pair of weapons connected by a chain. One of the weapons is always a dagger, the other is a blade of the users preference.
 
-Each time a creature is hit with the dagger it reaps the blood from the wound dealing 1d4 magical piercing damage and gaining one charge. Creatures that. The dagger can store a maximum of ten charges, any charges gained beyond this are lost. 
+Each time a creature is hit with the dagger it reaps the blood from the wound dealing 1d4 magical piercing damage and gaining one charge. Creatures that do not have blood, such as skeletons, still take the magical piercing but do not create a charge. The dagger can store a maximum of ten charges, any charges gained beyond this are lost. 
+
+As a bonus action the wielder of the Blood Weaver Blades may use some charges from the dagger to activate one of the following effects:
+- The blood stored in the dagger seeps across the chain 
