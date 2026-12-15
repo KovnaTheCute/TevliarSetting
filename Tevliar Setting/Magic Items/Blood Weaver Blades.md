@@ -6,6 +6,8 @@ Blood weaver blades consist of a pair of weapons connected by a chain. One of th
 Each time a creature is hit with the dagger it reaps the blood from the wound dealing 1d4 magical piercing damage and gaining one charge. Creatures that do not have blood, such as skeletons, still take the magical piercing but do not create a charge. The dagger can store a maximum of ten charges, any charges gained beyond this are lost. 
 
 As a bonus action the wielder of the Blood Weaver Blades may use some charges from the dagger to activate one of the following effects:
-- The blood stored in the dagger seeps along the chain and across the blade sharpening it to a point. The wielder may expend any number of the daggers charges, up to a maximum of five. For each charge expended this way the blade gets an additional +1 to hit and an extra 1d6 slashing damage. 
+- The blood stored in the dagger seeps along the chain and across the blade sharpening it to a point. The wielder may expend any number of the daggers charges, up to a maximum of five. For each charge expended this way the blade gets an additional +1 to hit and an extra 1d6 damage. 
 - The blood stored in the dagger wraps around the user, forming a swirling vortex of blood in defense. The wielder may expend any number of the daggers charges, up to maximum of five. For each charge expended this way the wielder gains +1 AC until the start of their next turn. 
 - The blood clings to the limbs of the wielder, enhancing their physical capabilities. Until the start of the wielders next turn they are unaffected by difficult terrain, can move double their usual speed, and can jump double the usual distance. Additionally the wielder does not suffer any damage due to falling during the duration.
+
+After twelve hours without gaining a charge the daggers start to lose charges. The first time the bl
