@@ -15,3 +15,5 @@ After twelve hours without gaining a charge the dagger starts to lose charges. T
 
 **DM NOTE:**
 The vast majority of Blood Weaver Blades are cursed. Once attuned to the blades the wielder can not undo their attunement. If the wielder ever grows farther then 50ft from the blades they immediately begin growing sickly. Every hour spent away from the blades inflicts the user with a level of exhaustion as the blood drains from their body forming a faint trail in the rough direction of the blades. 
+
+If remove curse is used to try and free a creature from the blades attunement the caster of the spell must succeed a DC 25 ability check using their spellcasting modifier. For every level that remove curse is upcast the check is reduced by 2
