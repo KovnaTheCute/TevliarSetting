@@ -1,1 +1,1 @@
-Very rare sword and dagger
+Very rare 
