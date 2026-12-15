@@ -10,7 +10,7 @@
 [[Scale of Storms Command]]
 [[Zephyr's Armor]]
 
-[[Blood Weaver]]
+[[Blood Weaver Blades]]
 
 # Legendary
 [[Amulet of Abyssal Lament]]
