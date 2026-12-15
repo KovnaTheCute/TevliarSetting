@@ -14,4 +14,4 @@ As a bonus action the wielder of the Blood Weaver Blades may use some charges fr
 After twelve hours without gaining a charge the dagger starts to lose charges. The first time the dagger loses charges it loses one charge. Every subsequent hour it loses an increasing number of charges, going up by one every hour (The second hour it loses two, the third hour it loses three, etc.). This continues until either the dagger gains a charge, or until no charges remain. Once the dagger runs out of charges it begins draining blood from the wielder. For each charge the dagger is supposed to lose, it instead deals 1d6 damage to the wielder and continues to increment upwards every hour.
 
 **DM NOTE:**
-The vast majority of Blood Weaver Blades are cursed
+The vast majority of Blood Weaver Blades are cursed. Once attuned to the blades the wielder can not undo their attunement. If the wielder ever grows farther then 50ft from the blades they immediately begin growing sickly. Every hour spent away from the blades inflicts the user with a level of exhaustion as the blood drains from their body forming a faint trail in the rough direction of the blades. 
