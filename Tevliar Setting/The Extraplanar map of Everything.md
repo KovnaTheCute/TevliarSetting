@@ -18,4 +18,6 @@ The Fey Wilds are a wonderous mimicry of the Material Plane. There are no maps n
 Despite being unpredictable and seemingly purely chaotic the Fey Wilds are bound by unbreakable rules that the entire plane acts under. Though rules change with rulers there are three planar rules that are immutable by anyone short of Soluna:
 - Rule 1. The beings that originate and are born of the Wilds are subject to the rules of the Wilds regardless of where they travel, including interdimensional travel.
 - Rule 2. Any beings within the Wilds are subject to the rules of the Wilds, regardless of who they are set by or where they are set. Any being with power over a space dictates the rules within it. 
-- Rule 3. Any and all beings within the Wilds are incapable of lying at any time. Lies st
+- Rule 3. Any and all beings within the Wilds are incapable of telling knowing falsehoods at any time. As such agreements made within the Wilds are binding and can not be broken. 
+
+The Fey Wilds itself is a product of these rule, with the beings born of it inherently striving for the highest placement in its hierarchy. As opposed to logic beings must possess control to gain power. Fey themselves are unpredictable as they all have different ambitions regarding what they hold power over and most can not be understood by outsiders. Magic permeates the 
