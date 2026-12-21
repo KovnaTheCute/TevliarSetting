@@ -5,5 +5,9 @@ The structure of the realms, although more rigid, is still incomprehensible. The
 ## The Material Realm
 The Material Realm is commonly understood to resemble a kind of disc, wedged between the two other realms it falls commonly under their influence. The center of the disc is the Material Plane, the plane Tevliar itself occupies along with the mortals that live upon it. Surrounding it are four other planes. Two opposing sides are occupied by the Fey Wilds and the Shadow Fell, the other two opposing sides are occupied by the Nine Hells and Heaven, with the Abyss occupying the lower layers of the Nine Hells.
 
+All beings that originate in the Material Realm follow the same rules:
+- They are made of some physical material, and are bound to the restrictions of such. Note that although some creatures seem incorporeal or non-physical they are still comprised of some kind of particle or are altered by magic. Magic is inherently not from the Material Realm despite it being contained in nearly everything to some capacity.
+- They are mortal in the sense that they can always be killed. All beings in the Material Realm possess a soul of some kind, whether they are the lowliest demon or the foulest of fey. Souls are unique to the Material Realm th
+
 #### The Material Plane
-The Material Plane is seen as the primary plane given that most beings who have a stake in mapping the realms originate from it. The majority of Beings born outside of it either have very little interest in the realms and their structure, or they have an intrinsic understanding that is beyond the mind of mortals. All beings hailing from the material plane are mortal and made up of physical material, note that entities that are incorporeal are either not from the material plane or are actually amorphous.
+The Material Plane is seen as the primary plane given that most beings who have a stake in mapping the realms originate from it. The majority of Beings born outside of it either have very little interest in the realms and their structure, or they have an intrinsic understanding that is beyond the mind of mortals.
