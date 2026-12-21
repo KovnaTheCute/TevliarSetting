@@ -30,4 +30,7 @@ The inhabitants of the Shadowfell are primarily mindless husks of those trapped 
 #### Eden
 Eden is one of the two afterlife planes. Souls whom are deemed good and righteous are brought to Eden to become angels. The god that the souls worshipped in life influences what form the Angels take though they universally possess a halo and wings. Eden is a perfect paradise of luxury. All within Eden is perfect.
 
-The Angels that reside in Eden rarely leave. Paradise is intoxicating and the few that do leave tend to look down on all other creatures and gestures. Some angels whom spend enough time outside Eden are driven mad by the imperfections that are omnipresent in everything beyond them. Regardless of whether an Angel 
+The Angels that reside in Eden rarely leave. Paradise is intoxicating and the few that do leave tend to look down on all other creatures and gestures. Some angels whom spend enough time outside Eden are driven mad by the imperfections that are omnipresent in everything beyond them. Regardless of whether an Angel has been driven mad, they are unpredictable. Although the souls were righteous and good in life Angels disregard other life that isn't as perfect as them. Even the most righteous souls suffer the taint of perfection and the spoils of the highest pedestal.
+
+#### Nod
+Nod is the opposite of Eden, being the second of the two afterlife planes. Unusually Nod is itself broken up into layers, which although they are not physically connected they form frequent and volatile conne 
