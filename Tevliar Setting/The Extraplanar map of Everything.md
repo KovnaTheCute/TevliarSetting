@@ -1,1 +1,1 @@
-The setting of Tevliar is struc
+The setting of Tevliar is structured in a division of three realms: The material realm, the elemental realm, and the gods realm. These three realms exist separate from one another however they are at the same time intrinsically connected as they occasionally overlap in space under exceptional circumstances. Although the structure of the three realms is loose and largl
