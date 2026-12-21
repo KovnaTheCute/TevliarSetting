@@ -28,4 +28,6 @@ The Shadowfell is the opposite to the Fey Wilds. A bleak and hopeless plane wher
 The inhabitants of the Shadowfell are primarily mindless husks of those trapped there, dangerous exaggerations of sorrow that lash out violently at anything else around them. Few who reside in the plane retain conscious thought although those who do exist in agony, unable to leave with a diluted soul. Only one being rules the Shadowfell, that being The Ruler of Nothing. Those who enter the Shadowfell are snared by the dilution, and those who are warped by it are unable to ever be reverted back.
 
 #### Eden
-Eden is one of the two afterlife planes
+Eden is one of the two afterlife planes. Souls whom are deemed good and righteous are brought to Eden to become angels. The god that the souls worshipped in life influences what form the Angels take though they universally possess a halo and wings. Eden is a perfect paradise of luxury. All within Eden is perfect.
+
+The Angels that reside in Eden rarely leave. Paradise is intoxicating and the few that do leave tend to look down on all other creatures and gestures. Some angels whom spend enough time outside Eden are driven mad by the imperfections that are omnipresent in everything beyond them. Regardless of whether an Angel 
