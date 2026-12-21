@@ -7,7 +7,12 @@ The Material Realm is commonly understood to resemble a kind of disc, wedged bet
 
 All beings that originate in the Material Realm follow the same rules:
 - They are made of some physical material, and are bound to the restrictions of such. Note that although some creatures seem incorporeal or non-physical they are still comprised of some kind of particle or are altered by magic. Magic is inherently not from the Material Realm despite it being contained in nearly everything to some capacity.
-- They are mortal in the sense that they can always be killed. All beings in the Material Realm possess a soul of some kind, whether they are the lowliest demon or the foulest of fey. Souls are unique to the Material Realm th
+- They are mortal in the sense that they can always be killed. All beings in the Material Realm possess a soul of some kind, whether they are the lowliest demon or the foulest of fey. Souls are unique to the Material Realm though their source is unknown, souls in other realms have not originated in them much like magic.
 
 #### The Material Plane
 The Material Plane is seen as the primary plane given that most beings who have a stake in mapping the realms originate from it. The majority of Beings born outside of it either have very little interest in the realms and their structure, or they have an intrinsic understanding that is beyond the mind of mortals.
+
+#### The Fey Wilds
+The Fey Wilds are a wonderous mimicry of the Material Plane. There are no maps nor directions in the Wilds and travelling through them is treacherous as forests can pop up and disappear over night, seasons can change in a matter of minutes or miles, and entire areas can shift around resulting in directions being meaningless.
+
+Despite being unpredictable and seemingly purely chaotic the Fey Wilds are bound by rules and truth
