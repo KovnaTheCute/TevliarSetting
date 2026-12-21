@@ -1,3 +1,6 @@
+[[General Notes]]
+- Generalized notes that pertain to the setting. They are usually singular and don't need categorization
+
 [[Statblocks]]
 - Statblocks and Monsters.
 
