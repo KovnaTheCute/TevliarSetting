@@ -16,5 +16,6 @@ The Material Plane is seen as the primary plane given that most beings who have 
 The Fey Wilds are a wonderous mimicry of the Material Plane. There are no maps nor directions in the Wilds and travelling through them is treacherous as forests can pop up and disappear over night, seasons can change in a matter of minutes or miles, and entire areas can shift around resulting in directions being meaningless.
 
 Despite being unpredictable and seemingly purely chaotic the Fey Wilds are bound by unbreakable rules that the entire plane acts under. Though rules change with rulers there are three planar rules that are immutable by anyone short of Soluna:
-- Rule 1. The beings that originate and are born of the Wilds are completely incapable of telling falsehoods.
-- Rule 2. Any agreement that the beings born from the Wilds are a party of are binding for all parties.
+- Rule 1. The beings that originate and are born of the Wilds are subject to the rules of the Wilds regardless of where they travel, including interdimensional travel.
+- Rule 2. Any beings within the Wilds are subject to the rules of the Wilds, regardless of who they are set by or where they are set. Any being with power over a space dictates the rules within it. 
+- Rule 3. Any and all beings within the Wilds are incapable of lying at any time. Lies st
